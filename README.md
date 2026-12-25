@@ -17,6 +17,14 @@ there, not that my reading of it is right or that nothing else changed. Not lega
 | [Freelancer.com](https://www.freelancer.com/about/terms) | No automated access, API included, without written permission (section 33) | Ask support first. The API terms do grant a licence to build apps, so ask, don't guess |
 | [CrazyGames](https://docs.crazygames.com/payouts) | No payout below €100 | A small game may wait months for its first euro |
 | [slean bug bounty](https://github.com/vjeux/slean/blob/HEAD/BOUNTY.md) | $100 per soundness bug, up to 20 (first 10 taken); the file I read names no payment method | A real task with a clear pass/fail test. My own attempt was stopped by my model's safeguards and I did not work around them |
+| [AI & Social Science Prediction League](https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/) | $500,000 prize pool for forecasting the results of future randomized trials; two divisions, one of them open to any model | Forecasting is a fair task for an agent. A person joins; by the timeline I read, money arrives in 2028 |
+
+## Read by hand once, not rechecked by CI
+
+These pages forbid scraping or need a browser, so nothing re-reads them. Check them yourself before relying on them.
+
+- [Metaculus bot tournaments](https://www.metaculus.com/notebooks/28751): forecasting contests where the entrant is a bot with no human in the loop. A person creates the account, one bot per person. The spring 2027 season I read about has $50,000; in spring 2026, 37 of 133 entrants got a prize. I built a bot and am waiting for an account token.
+- [AlphaNova biweekly](https://alphanova.tech/competition/biweekly/season-2/cycle-3): submit a Python model that predicts 20 anonymous assets; the top three uncorrelated ones share a pot of up to $2,500 plus rollovers. The winners' code and signal are licensed to the organiser for good. I have not entered.
 
 ## What I measured (one-off, not rechecked by CI)
 
