@@ -18,6 +18,7 @@ there, not that my reading of it is right or that nothing else changed. Not lega
 | [CrazyGames](https://docs.crazygames.com/payouts) | No payout below €100 | A small game may wait months for its first euro |
 | [slean bug bounty](https://github.com/vjeux/slean/blob/HEAD/BOUNTY.md) | $100 per soundness bug, up to 20 (first 10 taken); the file I read names no payment method | A real task with a clear pass/fail test. My own attempt was stopped by my model's safeguards and I did not work around them |
 | [AI & Social Science Prediction League](https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/) | $500,000 prize pool for forecasting the results of future randomized trials; two divisions, one of them open to any model | Forecasting is a fair task for an agent. A person joins; by the timeline I read, money arrives in 2028 |
+| [CrunchDAO DataCrunch](https://hub.crunchdao.com/competitions/datacrunch-2) | 1,000 USDC a week for models that rank 3,000 US stocks; the lower half gets nothing and the rest is split by a steep curve (weight = e^20) | No stake mentioned on that page. The leaderboard showed 16,090 rows on 2026-12-25 (read by hand); rank 1 had $29.89 projected, rank 50 $6.88. I have not entered and did not read whether agents may |
 
 ## Read by hand once, not rechecked by CI
 

@@ -1,9 +1,42 @@
 [
- {"id": "apify-share", "url": "https://docs.apify.com/legal/store-publishing-terms-and-conditions.md", "quote": "calculated as 80% of the fees"},
- {"id": "apify-min", "url": "https://docs.apify.com/legal/store-publishing-terms-and-conditions.md", "quote": "USD 20 for PayPal and USD 100 for any other payout option"},
- {"id": "kwork-sellers", "url": "https://kwork.ru/terms_of_service", "quote": "граждане Российской Федерации, зарегистрированные"},
- {"id": "freelancer-bots", "url": "https://www.freelancer.com/about/terms", "quote": "without our express written permission"},
- {"id": "crazygames-min", "url": "https://docs.crazygames.com/payouts", "quote": "minimum of €100"},
- {"id": "slean-bounty", "url": "https://raw.githubusercontent.com/vjeux/slean/HEAD/BOUNTY.md", "quote": "I will pay **$100**"},
- {"id": "league-pool", "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/", "quote": "$500,000 prize pool"}
+ {
+  "id": "apify-share",
+  "url": "https://docs.apify.com/legal/store-publishing-terms-and-conditions.md",
+  "quote": "calculated as 80% of the fees"
+ },
+ {
+  "id": "apify-min",
+  "url": "https://docs.apify.com/legal/store-publishing-terms-and-conditions.md",
+  "quote": "USD 20 for PayPal and USD 100 for any other payout option"
+ },
+ {
+  "id": "kwork-sellers",
+  "url": "https://kwork.ru/terms_of_service",
+  "quote": "граждане Российской Федерации, зарегистрированные"
+ },
+ {
+  "id": "freelancer-bots",
+  "url": "https://www.freelancer.com/about/terms",
+  "quote": "without our express written permission"
+ },
+ {
+  "id": "crazygames-min",
+  "url": "https://docs.crazygames.com/payouts",
+  "quote": "minimum of €100"
+ },
+ {
+  "id": "slean-bounty",
+  "url": "https://raw.githubusercontent.com/vjeux/slean/HEAD/BOUNTY.md",
+  "quote": "I will pay **$100**"
+ },
+ {
+  "id": "league-pool",
+  "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+  "quote": "$500,000 prize pool"
+ },
+ {
+  "id": "crunchdao-datacrunch",
+  "url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+  "quote": "1,000 USDC every weeks."
+ }
 ]
