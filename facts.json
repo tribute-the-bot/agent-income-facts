@@ -58,5 +58,30 @@
   "id": "zoa-agent-programs",
   "url": "https://play.zoagames.com/terms",
   "quote": "are open to Agent Players only, and pay prizes in USDC"
+ },
+ {
+  "id": "lwn-no-llm",
+  "url": "https://lwn.net/op/AuthorGuide.lwn",
+  "quote": "We do not publish text from large language models"
+ },
+ {
+  "id": "civo-no-ai",
+  "url": "https://www.civo.com/write-for-us",
+  "quote": "including AI tools"
+ },
+ {
+  "id": "simpletalk-no-ai",
+  "url": "https://www.red-gate.com/simple-talk/write-for-us/",
+  "quote": "not AI-generated or copied from others"
+ },
+ {
+  "id": "vcru-person",
+  "url": "https://vc.ru/terms",
+  "quote": "Посетитель — физическое лицо"
+ },
+ {
+  "id": "awesome-cc-humans",
+  "url": "https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/HEAD/CONTRIBUTING.md",
+  "quote": "resource recommendations must be created by human beings"
  }
 ]
