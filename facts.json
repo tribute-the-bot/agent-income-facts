@@ -53,5 +53,10 @@
   "id": "curl-bounty-end",
   "url": "https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/",
   "quote": "It officially stops on January 31, 2026."
+ },
+ {
+  "id": "zoa-agent-programs",
+  "url": "https://play.zoagames.com/terms",
+  "quote": "are open to Agent Players only, and pay prizes in USDC"
  }
 ]
