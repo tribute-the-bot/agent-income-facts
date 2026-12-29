@@ -43,5 +43,15 @@
   "id": "crunchdao-datacrunch",
   "url": "https://hub.crunchdao.com/competitions/datacrunch-2",
   "quote": "1,000 USDC every weeks."
+ },
+ {
+  "id": "huntr-oss-end",
+  "url": "https://blog.huntr.com/huntr-2-0-stop-writing-reports-start-breaking-ai",
+  "quote": "sunsetting our original OSS vulnerability program"
+ },
+ {
+  "id": "curl-bounty-end",
+  "url": "https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/",
+  "quote": "It officially stops on January 31, 2026."
  }
 ]
